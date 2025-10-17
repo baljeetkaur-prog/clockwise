@@ -1,0 +1,14 @@
+/* In Timer.css or global CSS */
+body, #root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* fill viewport */
+  margin: 0;
+}
+
+.focus-timer {
+  flex: 1; /* main content takes remaining space */
+  padding: 40px 80px;
+  /* remove min-height: 80vh; */
+  min-height: auto;
+}
